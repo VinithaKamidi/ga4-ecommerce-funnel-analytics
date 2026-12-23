@@ -1,0 +1,88 @@
+{
+  "funnel": {
+    "stages": [
+      {
+        "stage": "1 session_start",
+        "users": 267116,
+        "conversion_from_previous": null
+      },
+      {
+        "stage": "2 view_item",
+        "users": 60354,
+        "conversion_from_previous": 0.2259
+      },
+      {
+        "stage": "3 add_to_cart",
+        "users": 12432,
+        "conversion_from_previous": 0.206
+      },
+      {
+        "stage": "4 begin_checkout",
+        "users": 5620,
+        "conversion_from_previous": 0.4521
+      },
+      {
+        "stage": "5 purchase",
+        "users": 2903,
+        "conversion_from_previous": 0.5165
+      }
+    ],
+    "overall_conversion": 0.01086793752526992,
+    "biggest_drop_stage": "3 add_to_cart",
+    "biggest_drop_conversion": 0.206
+  },
+  "device_comparison": {
+    "desktop_conversion": 0.01604792708964023,
+    "mobile_conversion": 0.0168136225798927,
+    "diff_desktop_minus_mobile": -0.0007656954902524708,
+    "ci_95": [
+      -0.00176163153256353,
+      0.00021818737497828053
+    ],
+    "z": -1.5232141706827462,
+    "p_value": 0.1277051319376735,
+    "caveat": "observational segment comparison, not a randomized test"
+  },
+  "retention": {
+    "avg_week1_retention": 0.04223928616009052,
+    "avg_week4_retention": 0.011805267636982565,
+    "cohorts": 14
+  },
+  "top_segments_by_users": [
+    {
+      "device_category": "desktop",
+      "first_medium": "organic",
+      "users": 59009,
+      "conversion_rate": 0.0149,
+      "revenue_per_purchaser_usd": 76.54
+    },
+    {
+      "device_category": "mobile",
+      "first_medium": "organic",
+      "users": 40441,
+      "conversion_rate": 0.016,
+      "revenue_per_purchaser_usd": 84.67
+    },
+    {
+      "device_category": "desktop",
+      "first_medium": "(none)",
+      "users": 37361,
+      "conversion_rate": 0.0153,
+      "revenue_per_purchaser_usd": 86.04
+    },
+    {
+      "device_category": "desktop",
+      "first_medium": "<Other>",
+      "users": 27292,
+      "conversion_rate": 0.0139,
+      "revenue_per_purchaser_usd": 78.64
+    },
+    {
+      "device_category": "mobile",
+      "first_medium": "(none)",
+      "users": 25328,
+      "conversion_rate": 0.0165,
+      "revenue_per_purchaser_usd": 80.08
+    }
+  ]
+}
