@@ -1,0 +1,17 @@
+device_category,first_medium,users,purchasers,conversion_rate,revenue_usd,revenue_per_purchaser_usd
+desktop,organic,59009,881,0.0149,67431.0,76.54
+mobile,organic,40441,649,0.016,54953.0,84.67
+desktop,(none),37361,570,0.0153,49045.0,86.04
+desktop,<Other>,27292,379,0.0139,29804.0,78.64
+mobile,(none),25328,419,0.0165,33552.0,80.08
+desktop,referral,23234,437,0.0188,38768.0,88.71
+mobile,<Other>,18721,282,0.0151,20969.0,74.36
+mobile,referral,15916,288,0.0181,20672.0,71.78
+desktop,cpc,8342,131,0.0157,11700.0,89.31
+mobile,cpc,5602,82,0.0146,6304.0,76.88
+tablet,organic,2292,27,0.0118,1389.0,51.44
+desktop,(data deleted),1667,120,0.072,10696.0,89.13
+tablet,(none),1420,22,0.0155,1146.0,52.09
+mobile,(data deleted),1167,82,0.0703,10754.0,131.15
+tablet,<Other>,1088,19,0.0175,1475.0,77.63
+tablet,referral,870,19,0.0218,2630.0,138.42

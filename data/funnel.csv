@@ -1,0 +1,6 @@
+step,stage,users,conversion_from_previous,conversion_from_start
+1,1 session_start,267116,,1.0
+2,2 view_item,60354,0.2259,0.2259
+3,3 add_to_cart,12432,0.206,0.0465
+4,4 begin_checkout,5620,0.4521,0.021
+5,5 purchase,2903,0.5165,0.0109
